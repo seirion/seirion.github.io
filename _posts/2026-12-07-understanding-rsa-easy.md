@@ -2,7 +2,7 @@
 layout: post
 title:  "RSA 쉽게 이해하기"
 comments: true
-date:   2026-12-08 16:00:00
+date:   2026-12-07 16:00:00
 ---
 
 예전에 [RSA를 이해해 보자](/understanding-rsa/) 라는 글을 썼는데, 다시 읽어 보니 용어와 증명이 바로 튀어나와서 처음 보는 사람은 따라오기 어려울 것 같다.

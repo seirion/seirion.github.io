@@ -2,7 +2,7 @@
 layout: post
 title:  "타원곡선 암호(ECC) 쉽게 이해하기"
 comments: true
-date:   2026-12-08 15:00:00
+date:   2026-12-07 15:00:00
 ---
 
 예전에 [Elliptic-curve cryptography](/elliptic-curve-cryptography/) 라는 글을 썼는데, 다시 읽어 보니 수식과 코드 위주라서 처음 보는 사람은 따라오기 어려울 것 같다.
